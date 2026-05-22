@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\cbacilio\\\\opt\\\\workspace\\\\claude\\\\code\\\\go\\\\example-skill-commit\" -Recurse -File | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\('C:\\\\Users\\\\cbacilio\\\\opt\\\\workspace\\\\claude\\\\code\\\\go\\\\example-skill-commit', '.'\\) })",
-      "PowerShell(cd \"C:\\\\Users\\\\cbacilio\\\\opt\\\\workspace\\\\claude\\\\code\\\\go\\\\example-skill-commit\"; Get-ChildItem -Path \".\" -Force -Depth 2 | Where-Object { $_.FullName -notmatch '\\\\.git' } | Format-Table -AutoSize FullName, PSIsContainer)"
-    ]
-  }
-}
