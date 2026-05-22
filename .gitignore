@@ -1,0 +1,33 @@
+# Binarios Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Artefactos de build
+/bin/
+/dist/
+*.out
+
+# Cache de Go
+/vendor/
+go.sum
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/settings.local.json
+
+# Archivos temporales
+diff.txt
+*.tmp
+*.log
+
+# Windows
+Thumbs.db
+desktop.ini
